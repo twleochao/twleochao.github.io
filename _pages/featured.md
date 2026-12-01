@@ -29,7 +29,7 @@ feature_row:
   - icon: "fas fa-sitemap"
     alt: "ARCALA Lab"
     title: "ARCALA Lab, UCI"
-    excerpt: "LLM evaluation methodology: Chat-Bloom taxonomy, transformer classifier training, and eval harness design. Chat-Bloom accepted at SIGCSE Virtual 2026."
+    excerpt: "LLM evaluation methodology: Chat-Bloom taxonomy, transformer classifier training, and eval harness design. Chat-Bloom: SIGCSE Virtual 2026, Outstanding Paper Award."
     url: "/projects/arcala/"
     btn_label: "View Research"
     btn_class: "btn--primary"

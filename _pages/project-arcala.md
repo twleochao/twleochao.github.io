@@ -18,7 +18,7 @@ Research at ARCALA Lab under Prof. Thomas Yeh, focused on LLM evaluation methodo
 We built and deployed **iGPT**, a custom LLM chatbot instrumented to capture interaction metadata in real-time, across two consecutive offerings (Fall 2024 and Winter 2025) of a CS1 course, collecting **8,076 prompt-response samples** from 172 of 234 enrolled students.
 
 ## The Evaluation Framework: Chat-Bloom
-We designed **Chat-Bloom**, an LLM evaluation taxonomy derived from Bloom's taxonomy, to classify behavioral shifts in human-LLM interaction logs. It measures, per turn, the cognitive offloading level of both student prompts and AI responses. Labels were validated through inter-rater reliability testing with four coders (**Gwet's AC2 = 0.81**, linear-weighted).
+I first-authored **Chat-Bloom**, an evaluation taxonomy for student-AI interactions derived from Bloom's taxonomy, to classify behavioral shifts in human-LLM interaction logs. It measures, per turn, the cognitive offloading level of both student prompts and AI responses. I curated and analyzed the 8,076 prompt-response pairs, with labels validated by four coders (**Gwet's AC2 = 0.81**, linear-weighted).
 
 To automate classification at scale, I fine-tuned **DistilBERT, BERT, and RoBERTa** and stacked them with a logistic regression meta-classifier over conversation context, reaching **81.1% accuracy** (0.70 macro-F1) versus 77.1% for the best single model, enabling systematic analysis of LLM-assisted workflow patterns across entire quarters.
 
@@ -29,4 +29,4 @@ I built **PREVAIL**, a predictive-replay evaluation harness to measure next-turn
 I built an LLM-as-a-Judge classification pipeline using OpenAI models for automated Chat-Bloom taxonomy labeling, benchmarking against the trained classifier ensemble.
 
 ### Manuscripts
-* **Chao, L., et al.** "Chat-Bloom: A Taxonomy for Classifying Cognitive Offloading in Student-AI Interactions in CS Education." *(Accepted, SIGCSE Virtual 2026)*
+* **Chao, L., et al.** "Chat-Bloom: A Taxonomy for Classifying Cognitive Offloading in Student-AI Interactions in CS Education." *(SIGCSE Virtual 2026, **Outstanding Paper Award**)*
