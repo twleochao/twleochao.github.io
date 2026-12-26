@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Leo Chao"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "MSCS student at UC San Diego"
+  bio    : "Incoming @ Microsoft | MSCS @ UCSD | Research @ McAuley Lab"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
