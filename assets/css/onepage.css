@@ -1,0 +1,345 @@
+/* Site styles layered on top of the Minimal Mistakes dark skin.
+   Colors: background #252a34, accent #8AA391, body text #d6d6d6,
+   muted text #a0a0a0 (both above 4.5:1 on the background). */
+
+/* ---------- Masthead (all pages) ---------- */
+
+.masthead {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: #252a34 !important;
+  border-bottom: 1px solid #333;
+}
+
+.masthead__inner-wrap,
+.greedy-nav {
+  background-color: #252a34 !important;
+}
+
+.greedy-nav a {
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+
+.custom-nav-link {
+  display: block;
+  position: relative;
+  color: #fff !important;
+  text-decoration: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding-bottom: 5px;
+}
+
+.custom-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 4px;
+  background-color: #8AA391;
+  transition: width 0.25s ease-in-out;
+}
+
+.custom-nav-link:hover {
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+.custom-nav-link:hover::after {
+  width: 100%;
+}
+
+/* Detail pages: let the content column use the full width. */
+.page__inner-wrap {
+  max-width: 100% !important;
+  padding-right: 20px !important;
+}
+
+/* Detail pages: keep the theme's sticky author sidebar below the sticky
+   masthead instead of sliding under it. */
+@media (min-width: 1024px) {
+  .sidebar.sticky {
+    top: 5rem;
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* ---------- Home page ---------- */
+
+#main.onepage {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+  font-size: 17px;
+  line-height: 1.65;
+  color: #d6d6d6;
+}
+
+.onepage a {
+  color: #8AA391;
+  text-decoration: none;
+}
+
+.onepage a:hover {
+  text-decoration: underline;
+}
+
+.onepage a:focus-visible,
+.onepage button:focus-visible {
+  outline: 2px solid #8AA391;
+  outline-offset: 2px;
+}
+
+.onepage p {
+  margin: 0 0 0.8em;
+}
+
+/* Header */
+
+.op-header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin: 48px 0 8px;
+}
+
+.op-photo {
+  flex: none;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(138, 163, 145, 0.4);
+}
+
+.op-name {
+  margin: 0 0 4px;
+  font-size: 2.1em;
+  line-height: 1.2;
+}
+
+.op-line {
+  margin: 0 0 12px !important;
+  color: #d6d6d6;
+}
+
+.op-icons {
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.3em;
+}
+
+.op-icons a {
+  color: #d6d6d6;
+}
+
+.op-icons a:hover {
+  color: #8AA391;
+  text-decoration: none;
+}
+
+/* Sections. The theme's smooth scrolling ignores scroll-margin-top and stops
+   20px above the target, so each section carries its own clearance for the
+   sticky masthead as top padding, pulled back up with a negative margin.
+   pointer-events keeps that transparent padding from covering links above. */
+
+.op-section {
+  padding-top: 4rem;
+  margin-top: -1.5rem;
+  scroll-margin-top: 1.5rem;
+  pointer-events: none;
+}
+
+.op-section > * {
+  pointer-events: auto;
+}
+
+.op-heading {
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #444;
+  color: #a0a0a0;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.op-text > :last-child {
+  margin-bottom: 0;
+}
+
+.op-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.op-item {
+  margin: 0 0 14px;
+}
+
+.op-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Rows with a date: text on the left, date in a right-aligned column. */
+.op-item--dated {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  grid-template-areas:
+    "title date"
+    "body  .";
+  column-gap: 24px;
+}
+
+.op-item--dated .op-title { grid-area: title; }
+.op-item--dated .op-date  { grid-area: date; }
+.op-item--dated .op-body  { grid-area: body; }
+
+.op-date {
+  color: #a0a0a0;
+  font-size: 0.9em;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1em;
+}
+
+#research .op-title {
+  font-weight: bold;
+}
+
+.op-authors,
+.op-note,
+.op-status,
+.op-desc {
+  color: #d6d6d6;
+}
+
+.op-venue,
+.op-note,
+.op-status {
+  font-style: italic;
+}
+
+.op-venue strong {
+  color: #8AA391;
+  font-style: normal;
+}
+
+.op-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+
+/* "origami" in Beyond the Lab: shows the crane photo on hover, keyboard
+   focus or tap. */
+
+.op-text {
+  position: relative;
+}
+
+.hover-reveal {
+  position: relative;
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px dashed #8AA391;
+  border-radius: 0;
+  background: none;
+  color: #8AA391;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hover-reveal .hidden-content {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 10px;
+  background: #252a34;
+  border: 1px solid #8AA391;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  text-align: center;
+  font-size: 0.85em;
+  font-weight: normal;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.hover-reveal:hover .hidden-content,
+.hover-reveal:focus .hidden-content {
+  display: block;
+}
+
+.hover-reveal img {
+  display: block;
+  max-width: 100%;
+  border-radius: 4px;
+  margin: 0 auto 5px;
+}
+
+/* ---------- Footer (all pages) ---------- */
+
+.page__footer-copyright {
+  color: #a0a0a0;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 600px) {
+  .op-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .op-icons {
+    justify-content: center;
+  }
+
+  .op-item--dated {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "title"
+      "date"
+      "body";
+  }
+
+  .op-date {
+    text-align: left;
+    padding-top: 0;
+  }
+
+  /* Anchor the crane popup to the paragraph so it stays on screen. */
+  .hover-reveal {
+    position: static;
+  }
+
+  .hover-reveal .hidden-content {
+    left: 0;
+    right: 0;
+    transform: none;
+    width: auto;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,112 @@
+# Home page content. _layouts/onepage.html renders every section below in order.
+# Text fields accept Markdown (links, **bold**). A section with no items or
+# text is not shown.
+#
+# Add a news item: put it at the top of the News section's items.
+#   - date: "01/2027"
+#     title: "Something happened at **Somewhere**."
+#
+# Add a job: add an entry to the Experience section's items.
+#   - title: "**Company**, Role. City, ST."
+#     date: "Jan 2027 - Mar 2027"
+#     description: "One line about the work."    # optional
+#
+# Add a paper: add an entry to the Research section's items.
+#   - title: "Paper Title"
+#     authors: "**Leo Chao**, Coauthor One, Coauthor Two"
+#     venue: "Venue 2027"                        # **bold** text shows in the accent color
+#     links:
+#       - label: "Paper"
+#         url: "https://..."
+#
+# Optional fields on any item: date, authors, venue, note, status,
+# description, links.
+
+header:
+  name: "Leo Chao"
+  line: "MSCS student at UC San Diego"
+  photo: "/assets/images/bio-photo.jpg"
+  photo_alt: "Leo Chao"
+  links:
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:leo.yt.chao@gmail.com"
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/twleochao"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://linkedin.com/in/leoytchao"
+
+sections:
+  - id: "about"
+    title: "About"
+    text: |
+      I'm interested in ML training and interpretability. At UC San Diego, I work with [Xin Xu](https://xxupiano.github.io/) in the McAuley Lab on interpreting music language models. In summer 2027, I'll be an Applied Scientist Intern at Microsoft.
+
+      Before that, I studied computer science at UC Irvine, where I worked on LLMs in education with Prof. Thomas Yeh at the ARCALA Lab.
+
+      Contact: [leo.yt.chao@gmail.com](mailto:leo.yt.chao@gmail.com)
+
+  - id: "news"
+    title: "News"
+    items:
+      - date: "12/2026"
+        title: "I'll be joining **Microsoft** as an Applied Scientist Intern in summer 2027."
+      - date: "11/2026"
+        title: "**Chat-Bloom** received an Outstanding Paper Award at SIGCSE Virtual 2026."
+      - date: "09/2026"
+        title: "Started my MSCS at **UC San Diego**."
+      - date: "06/2026"
+        title: "Graduated from **UC Irvine** with a BS in Computer Science."
+      - date: "05/2026"
+        title: "Joined the **McAuley Lab** to work on interpretability of music language models."
+
+  - id: "research"
+    title: "Research"
+    items:
+      - title: "Chat-Bloom: A Taxonomy for Classifying Cognitive Offloading in Student-AI Interactions in CS Education"
+        authors: "**Leo Chao**, Christiana Cho, Candice Lu, Mikayla McGrath, Troy Yeh, Misaki Rios, Ellie Yeh, Sowmiyalakshmi Ganesh, Thomas Yeh"
+        venue: "SIGCSE Virtual 2026, **Outstanding Paper Award**"
+        links:
+          - label: "Paper"
+            url: "https://dl.acm.org/doi/10.1145/3795867.3830977"
+          - label: "Details"
+            url: "/projects/arcala/"
+      - title: "Interpreting music language models with sparse autoencoders"
+        note: "With Xin Xu, McAuley Lab, UC San Diego"
+        status: "Work in progress"
+      - title: "LLM Activation Steering"
+        note: "Independent project, 2026"
+        description: "Steering sentiment and truthfulness in Gemma by adding sparse autoencoder features at inference time."
+        links:
+          - label: "Code"
+            url: "https://github.com/twleochao/llm-activation-steering"
+          - label: "Details"
+            url: "/projects/activation-steering/"
+
+  - id: "experience"
+    title: "Experience"
+    items:
+      - title: "**Microsoft**, Applied Scientist Intern (incoming). Redmond, WA."
+        date: "Summer 2027"
+      - title: "**LSEV USA Corp**, AI Intern. Irvine, CA."
+        date: "Jun 2026 - Aug 2026"
+        description: "Built an LLM-as-a-judge filter for product claims extracted from reviews, reaching 96% agreement with human labels."
+      - title: "**Acer**, AI Systems Intern. Taipei, Taiwan."
+        date: "Jun 2025 - Aug 2025"
+        description: "Built a multi-agent system that automates parts of the software development lifecycle, using Google ADK and Vertex AI."
+
+  - id: "education"
+    title: "Education"
+    items:
+      - title: "**University of California, San Diego**, MS in Computer Science and Engineering."
+        date: "Sep 2026 - Jun 2028 (expected)"
+      - title: "**University of California, Irvine**, BS in Computer Science, Intelligent Systems."
+        date: "Sep 2023 - Jun 2026"
+        description: "GPA 3.96. Outstanding Contribution to Research Award."
+
+  - id: "beyond"
+    title: "Beyond the Lab"
+    text: |
+      I've been playing classical [piano](/piano/) since I was a kid. I also enjoy <button type="button" class="hover-reveal">origami<span class="hidden-content"><img src="/assets/images/tinycrane.jpg" alt="Origami crane">a ~1cm^3 paper crane I made (the inspiration for this site's theme)</span></button>, pour-over coffee, and poker.

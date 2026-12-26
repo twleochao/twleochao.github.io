@@ -1,7 +1,11 @@
 main:
-  - title: "Featured"
-    url: /featured/
   - title: "About"
-    url: /about/
-  - title: "CV"
-    url: /assets/files/cv.pdf
+    url: /#about
+  - title: "Research"
+    url: /#research
+  - title: "Experience"
+    url: /#experience
+  - title: "Education"
+    url: /#education
+  - title: "Beyond the Lab"
+    url: /#beyond

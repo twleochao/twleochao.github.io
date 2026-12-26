@@ -13,12 +13,13 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Leo (Yi-Ting) Chao
+title: Leo Chao
 masthead_title: " "
 logo: "/assets/images/crane-logo.png"
 email: leo.yt.chao@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Leo (Yi-Ting) Chao. Research portfolio in mechanistic interpretability and LLM evaluation.
+  Leo Chao, MSCS student at UC San Diego. Interested in ML training and interpretability.
+url: "https://twleochao.github.io"
 github_username: twleochao
 minimal_mistakes_skin: dark
 
@@ -54,33 +55,22 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 author:
-  name   : "Leo (Yi-Ting) Chao"
+  name   : "Leo Chao"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "MSCS @ UC San Diego<br>Research @ McAuley Lab, UCSD"
+  bio    : "MSCS student at UC San Diego"
   links:
-    - label: "Linkedin"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://linkedin.com/in/leoytchao"
-    - label: "Github"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/twleochao"
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
       url: "mailto:leo.yt.chao@gmail.com"
-
-footer:
-  links:
-    - label: "Linkedin"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://linkedin.com/in/leoytchao"
-    - label: "Github"
+    - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/twleochao"
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:leo.yt.chao@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com/in/leoytchao"
 
 defaults:
   # _posts

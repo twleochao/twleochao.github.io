@@ -1,0 +1,69 @@
+---
+layout: default
+---
+{%- assign home = site.data.home -%}
+<div id="main" class="onepage" role="main">
+  {%- assign header = home.header -%}
+  {%- if header -%}
+  <header class="op-header">
+    {%- if header.photo %}
+    <img class="op-photo" src="{{ header.photo | relative_url }}" alt="{{ header.photo_alt }}">
+    {%- endif %}
+    <div class="op-intro">
+      <h1 class="op-name">{{ header.name }}</h1>
+      {%- if header.line %}
+      <p class="op-line">{{ header.line }}</p>
+      {%- endif %}
+      {%- assign header_links = header.links | size -%}
+      {%- if header_links > 0 %}
+      <ul class="op-icons">
+        {%- for link in header.links %}
+        <li><a href="{{ link.url | relative_url }}" aria-label="{{ link.label }}"><i class="{{ link.icon }}" aria-hidden="true"></i></a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </header>
+  {%- endif %}
+
+  {%- for section in home.sections %}
+    {%- assign text_size = section.text | strip | size -%}
+    {%- assign item_count = section.items | size -%}
+    {%- if text_size > 0 or item_count > 0 %}
+  <section id="{{ section.id }}" class="op-section">
+    <h2 class="op-heading">{{ section.title }}</h2>
+    {%- if text_size > 0 %}
+    <div class="op-text">{{ section.text | markdownify }}</div>
+    {%- endif %}
+    {%- if item_count > 0 %}
+    <ul class="op-list">
+      {%- for item in section.items %}
+      <li class="op-item{% if item.date %} op-item--dated{% endif %}">
+        <div class="op-title">{{ item.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+        {%- if item.date %}
+        <div class="op-date">{{ item.date }}</div>
+        {%- endif %}
+        {%- if item.authors or item.venue or item.note or item.status or item.description or item.links %}
+        <div class="op-body">
+          {%- if item.authors %}<div class="op-authors">{{ item.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+          {%- if item.venue %}<div class="op-venue">{{ item.venue | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+          {%- if item.note %}<div class="op-note">{{ item.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+          {%- if item.status %}<div class="op-status">{{ item.status | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+          {%- if item.description %}<div class="op-desc">{{ item.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+          {%- if item.links %}
+          <div class="op-links">
+            {%- for link in item.links %}
+            <a href="{{ link.url | relative_url }}">[{{ link.label }}]</a>
+            {%- endfor %}
+          </div>
+          {%- endif %}
+        </div>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </section>
+    {%- endif %}
+  {%- endfor %}
+</div>

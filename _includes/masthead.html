@@ -1,58 +1,16 @@
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
 {% assign logo_url = logo_path | relative_url %}
 
-<style>
-  .custom-nav-link {
-    display: block;
-    position: relative;
-    color: #fff !important;
-    text-decoration: none !important;
-    border: none !important;
-    box-shadow: none !important;
-    padding-bottom: 5px;
-  }
-
-  .custom-nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0%;
-    height: 4px;
-    background-color: #8AA391;
-    transition: width 0.25s ease-in-out;
-  }
-
-  .custom-nav-link:hover {
-    color: #fff !important;
-    box-shadow :none !important;
-  }
-  
-  .custom-nav-link:hover::after {
-    width: 100%; 
-  }
-
-  .greedy-nav a {
-    box-shadow: none !important;
-    text-decoration: none !important
-  }
-
-  .page__inner-wrap {
-    max-width: 100% !important;
-    padding-right: 20px !important;
-  }
-</style>
-
-<div class="masthead" style="background-color: #252a34 !important; border-bottom: 1px solid #333; position: relative; z-index: 999;">
-  <div class="masthead__inner-wrap" style="background-color: #252a34 !important;">
+<div class="masthead">
+  <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav class="greedy-nav" style="background-color: #252a34 !important;">
-        
-        <a class="site-logo" href="{{ '/' | relative_url }}">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+
+        <a class="site-logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}">
           <img src="{{ logo_url }}" alt="">
         </a>
-        
+        <span class="site-title" aria-hidden="true"></span>
+
         <ul class="visible-links">
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item">
@@ -62,7 +20,7 @@
             </li>
           {% endfor %}
         </ul>
-        
+
         <button class="greedy-nav__toggle hidden" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Menu" }}</span>
           <div class="navicon"></div>

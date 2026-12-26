@@ -29,4 +29,4 @@ I built **PREVAIL**, a predictive-replay evaluation harness to measure next-turn
 I built an LLM-as-a-Judge classification pipeline using OpenAI models for automated Chat-Bloom taxonomy labeling, benchmarking against the trained classifier ensemble.
 
 ### Manuscripts
-* **Chao, L., et al.** "Chat-Bloom: A Taxonomy for Classifying Cognitive Offloading in Student-AI Interactions in CS Education." *(SIGCSE Virtual 2026, **Outstanding Paper Award**)*
+* **Leo Chao**, Christiana Cho, Candice Lu, Mikayla McGrath, Troy Yeh, Misaki Rios, Ellie Yeh, Sowmiyalakshmi Ganesh, Thomas Yeh. "Chat-Bloom: A Taxonomy for Classifying Cognitive Offloading in Student-AI Interactions in CS Education." *SIGCSE Virtual 2026*, **Outstanding Paper Award**. [[Paper]](https://dl.acm.org/doi/10.1145/3795867.3830977)
