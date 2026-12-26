@@ -45,7 +45,7 @@ sections:
   - id: "about"
     title: "About"
     text: |
-      I'm interested in ML training and interpretability. At UC San Diego, I work with [Xin Xu](https://xxupiano.github.io/) in the McAuley Lab on interpreting music language models. In summer 2027, I'll be an Applied Scientist Intern at Microsoft.
+      I'm interested in ML training and interpretability. At UC San Diego, I work in the McAuley Lab on interpreting music language models. In summer 2027, I'll be an Applied Scientist Intern at Microsoft.
 
       Before that, I studied computer science at UC Irvine, where I worked on LLMs in education with Prof. Thomas Yeh at the ARCALA Lab.
 
@@ -74,8 +74,6 @@ sections:
         links:
           - label: "Paper"
             url: "https://dl.acm.org/doi/10.1145/3795867.3830977"
-          - label: "Details"
-            url: "/projects/arcala/"
       - title: "Interpreting music language models with sparse autoencoders"
         note: "With Xin Xu, McAuley Lab, UC San Diego"
         status: "Work in progress"
@@ -95,10 +93,10 @@ sections:
         date: "Summer 2027"
       - title: "**LSEV USA Corp**, AI Intern. Irvine, CA."
         date: "Jun 2026 - Aug 2026"
-        description: "Built an LLM-as-a-judge filter for product claims extracted from reviews, reaching 96% agreement with human labels."
+        description: "LLM eval for product intelligence platform."
       - title: "**Acer**, AI Systems Intern. Taipei, Taiwan."
         date: "Jun 2025 - Aug 2025"
-        description: "Built a multi-agent system that automates parts of the software development lifecycle, using Google ADK and Vertex AI."
+        description: "Multi-agent systems for software automation."
 
   - id: "education"
     title: "Education"
