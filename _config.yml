@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Leo Chao"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Incoming @ Microsoft | MSCS @ UCSD | Research @ McAuley Lab"
+  bio    : 'Incoming @ Microsoft \| MSCS @ UCSD \| Research @ McAuley Lab'  # pipes escaped so Markdown does not make a table
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
